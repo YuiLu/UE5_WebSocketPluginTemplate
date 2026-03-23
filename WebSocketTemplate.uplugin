@@ -1,0 +1,24 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "WebSocket IPC Template",
+	"Description": "Registers a WebSocket IPC plugin template in the New Plugin wizard. Place this plugin in your project's Plugins folder to add the template.",
+	"Category": "Editor",
+	"CreatedBy": "",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": false,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "WebSocketTemplate",
+			"Type": "Editor",
+			"LoadingPhase": "Default"
+		}
+	]
+}
